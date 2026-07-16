@@ -1,5 +1,21 @@
+import MainLayout from "../../components/layout/MainLayout";
+
 function DirectorDashboard() {
-    return <h1>Director Dashboard</h1>;
+
+    return (
+
+        <MainLayout>
+
+            <h1 className="text-3xl font-bold">
+
+                Director Dashboard
+
+            </h1>
+
+        </MainLayout>
+
+    );
+
 }
 
 export default DirectorDashboard;

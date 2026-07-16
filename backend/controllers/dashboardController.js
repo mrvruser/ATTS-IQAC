@@ -68,35 +68,93 @@ const mou=await Mou.countDocuments();
 
 res.json({
 
+    stats: {
 
-users,
+        users,
 
+        targets,
 
-targets,
+        metrics
 
+    },
 
-metrics,
+    publications: {
 
+        books,
 
-books,
+        journals,
 
-journals,
+        conferences,
 
-conferences,
+        patents
 
+    },
 
-patents,
+    academic: {
 
-placements,
+        placements,
 
-internships,
+        internships,
 
-nptel,
+        nptel,
 
-events,
+        events,
 
-mou
+        mou
 
+    },
+
+    chartData: {
+
+        labels: [
+
+            "Books",
+
+            "Journals",
+
+            "Conferences",
+
+            "Patents",
+
+            "Placements",
+
+            "Internships",
+
+            "NPTEL",
+
+            "Events",
+
+            "MoU"
+
+        ],
+
+        values: [
+
+            books,
+
+            journals,
+
+            conferences,
+
+            patents,
+
+            placements,
+
+            internships,
+
+            nptel,
+
+            events,
+
+            mou
+
+        ]
+
+    },
+
+    recentActivities: [],
+
+    notifications: []
 
 });
 
